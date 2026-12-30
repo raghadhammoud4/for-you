@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="#f9d9e8" name="theme-color"/><title>For You ♡</title><meta name="robots" content="noindex"><link href="style.css" rel="stylesheet"/></head><body>
+<main>
+<section aria-label="Your envelope" class="opening" id="opening">
+<button aria-label="Open the envelope" class="envelope" id="openEnvelope">
+<span class="envelope-back"></span><span class="paper"><span>For you ♡</span></span><span class="front"></span><span class="flap"></span><span class="wax">♡</span>
+<span class="hint">Tap to open</span>
+</button>
+</section>
+<section aria-label="Futaba and Kou" class="reveal" hidden="" id="reveal">
+<div aria-hidden="true" class="glitter" id="glitter"></div><div aria-hidden="true" class="flowers" id="flowers"></div>
+<div class="pair">
+<canvas aria-label="Futaba and Kou, three-dimensional characters constructed from individual cubes, holding hands. Drag to rotate them. Scroll or pinch to zoom." height="666" id="couple" role="img" tabindex="0" width="843"></canvas>
+<span class="name fofo" style="left: 291.688px; top: 82.4023px;">fofo</span>
+<span class="name rory" style="left: 382.656px; top: 71.3237px;">rori</span>
+</div>
+<div aria-label="Zoom controls" class="zoom-controls" role="group">
+<button aria-label="Zoom out" id="zoomOut" title="Zoom out">−</button>
+<input aria-label="Zoom level" id="zoomRange" max="170" min="50" step="5" type="range" value="100"/>
+<button aria-label="Zoom in" id="zoomIn" title="Zoom in">+</button>
+<button aria-label="Reset zoom" id="zoomReset" title="Reset zoom"><span id="zoomValue">85%</span></button>
+</div>
+<button aria-label="Go to next page" class="page-arrow next-arrow" id="nextPage" title="Next page"><span aria-hidden="true"></span></button>
+</section>
+
+<section aria-label="Our little corner" class="next-scene scrapbook-scene" hidden="" id="nextScene">
+<div class="scrapbook">
+<header class="scrap-banner">
+<div class="banner-copy"><div aria-hidden="true" class="bow">୨୧</div><h1>rori &amp; fofo's<br/>little corner</h1><div aria-hidden="true" class="banner-lace">✿ ♡ ✿</div></div>
+<div class="banner-photo"><img alt="Haum and Jiyu together" src="haum-jiyu.webp"/><span class="photo-tape"></span></div>
+</header>
+<nav aria-label="Scrapbook navigation" class="scrap-nav">
+<button id="previousPage" title="Return to fofo and rori">♡ Back</button>
+<a href="#welcomePanel">Our corner</a><a href="#musicPanel">Music box</a><a href="#photoBoard">Photo diary</a>
+</nav>
+<div class="scrap-grid">
+<section class="scrap-panel calendar-panel">
+<h2>❀ December 2026 ❀</h2><div aria-label="December 2026 calendar" class="calendar-grid" id="decemberCalendar"></div>
+<div class="calendar-caption">One more year with you ♡</div>
+</section>
+<section class="scrap-panel welcome-panel" id="welcomePanel">
+<h2>Welcome to our world!</h2>
+<div class="welcome-copy"><p>Life is sweeter with you in it.</p><p>From our random conversations to laughing over absolutely nothing, you make ordinary days feel special.</p><p>I hope we never run out of things to laugh about. ♡</p></div>
+<div class="mimi-sticker"><img alt="Mimi and Momo together" src="mimi-momo.webp"/></div>
+</section>
+<section class="scrap-panel music-panel" id="musicPanel">
+<h2>♫ Music box ♫</h2>
+<button aria-label="Pause CD spin" aria-pressed="true" class="disc-button" id="spinDisc"><span class="vinyl"><img alt="Seonghyeon" src="seonghyeon.webp"/><i class="disc-shine"></i><i class="disc-center"></i></span></button>
+<p class="disc-caption"><a class="song-link" href="https://open.spotify.com/track/3ChWuDWmquRpv0eHthXPFT?si=d03742959ab14ff6" rel="noopener noreferrer" target="_blank" title="Listen on Spotify">Lovelyz — For You ♫</a></p><button class="scrap-mini-button" id="discControl">Pause spin</button>
+</section>
+<section class="scrap-panel headphones-panel">
+<h2>Our listening party</h2>
+<div class="photo-frame headphones-photo"><img alt="Mimi and Momo listening to music together" src="headphones.webp"/></div>
+<p>Every song feels better with you ♫</p>
+</section>
+<section class="scrap-panel photo-board" id="photoBoard">
+<h2>♡ Our little photo diary ♡</h2>
+<div class="corkboard">
+<figure class="polaroid first"><img alt="A cat cuddled with a rabbit" src="rabbit-cat.webp"/><figcaption>literally us.</figcaption></figure>
+<div class="board-note"><span>✿</span><strong>to-do list</strong><p>♡ more late-night talks<br/>♡ more shared obsessions<br/>♡ more silly memories<br/>♡ no disappearing again!!</p></div>
+<figure class="polaroid second"><img alt="The rabbit and cat wearing glasses" src="rabbit-cat-glasses.webp"/><figcaption>us with one braincell</figcaption></figure>
+</div>
+</section>
+<section class="scrap-panel dessert-panel">
+<h2>Sweet little things</h2>
+<img alt="A cute bunny and cat sharing pudding" src="dessert-duo.webp"/>
+<button class="scrap-mini-button" id="sendHeart">Send love ♡</button><span aria-live="polite" class="heart-message" id="heartMessage"></span>
+</section>
+</div>
+<button aria-label="Go to the next page" class="scrap-next" id="scrapNext">Next ♡ <span aria-hidden="true">⌄</span></button>
+</div>
+</section>
+
+<section aria-label="Fofo’s Lucky Machine" class="third-scene lucky-scene" hidden="" id="thirdScene">
+<div class="lucky-page">
+<header class="lucky-header"><button aria-label="Return to scrapbook" class="lucky-back" id="thirdBack">♡ Back</button><div><h1>Fofo's Lucky Machine</h1><p>Turn the handle to unlock your surprises!</p></div><span class="lucky-counter" id="prizeCounter">0 / 8</span></header>
+<div class="lucky-layout">
+<div class="machine-area">
+<div class="machine" id="capsuleMachine">
+<div class="machine-top"><div class="machine-marquee"><i class="marquee-star">✦</i><span><small>FOFO'S</small><strong>Lucky Club</strong></span><i class="marquee-star">✧</i></div><div aria-hidden="true" class="marquee-bow">୨୧</div></div>
+<div class="machine-glass"><div class="cabinet-wall wall-left"></div><div class="cabinet-wall wall-right"></div><div class="cabinet-ceiling"></div><div class="cabinet-light"></div><div aria-hidden="true" class="glass-stickers"><span>♡</span><span>✦</span><span>✿</span><span>୨୧</span></div><div class="glass-glow"></div><div aria-hidden="true" class="machine-balls" id="machineBalls"></div></div>
+<div class="machine-trim"><span class="trim-lamp"></span><span class="trim-lamp"></span><span aria-hidden="true" class="trim-bow">୨୧</span><span class="trim-lamp"></span></div>
+<div class="machine-base"><div aria-hidden="true" class="base-vents"></div><div aria-hidden="true" class="base-stripes"></div>
+<div class="machine-rim"></div><div aria-hidden="true" class="coin-slot"><i></i><span>FREE ♡</span></div>
+<button aria-label="Turn the capsule machine handle" class="turn-handle" id="turnHandle"><span class="handle-dial"><i></i></span><span class="handle-caption">TURN</span></button>
+<div class="capsule-chute"><div class="chute-hole"><span aria-hidden="true">♡</span></div><div class="dropped-capsule" hidden="" id="droppedCapsule" style="--ball: #e8bc55;"></div></div>
+<div aria-hidden="true" class="machine-feet"></div>
+</div>
+</div>
+<p aria-live="polite" class="machine-status" id="machineStatus">Your first surprise is waiting ♡</p>
+</div>
+<aside aria-label="Surprise collection" class="prize-area">
+<div class="prize-display" id="prizeDisplay"><div class="empty-prize"><span>♡</span><p>Your capsule will open here.</p></div></div>
+<div class="collection-heading"><h2>My collection</h2><button class="reset-capsules" hidden="" id="resetCapsules">Start over</button></div>
+<div aria-label="Your unlocked prizes" class="prize-collection" id="prizeCollection"></div><button class="sky-next" hidden="" id="skyNext">One last surprise ♡</button>
+</aside>
+</div>
+</div>
+</section>
+<section aria-label="Together under the same sky" class="sky-scene" hidden="" id="skyScene">
+<div aria-hidden="true" class="night-nebula"></div>
+<div aria-hidden="true" class="night-stars" id="nightStars"></div>
+<div aria-hidden="true" class="shooting-star s-one"></div><div aria-hidden="true" class="shooting-star s-two"></div><div aria-hidden="true" class="shooting-star s-three"></div>
+<div aria-hidden="true" class="night-moon"></div>
+<div aria-hidden="true" class="night-horizon"></div>
+<canvas aria-hidden="true" class="fireworks-canvas" id="fireworksCanvas"></canvas>
+<div class="sky-content">
+<header class="sky-header"><button aria-label="Back to the capsule machine" class="sky-back" id="skyBack">♡ Back</button><div class="sky-title"><h1>Together under<br/>the same sky</h1><p>No matter how far apart we are, we look up at the same stars.</p></div><span aria-live="polite" class="wish-count" id="wishCount">0 / 6</span></header>
+<div aria-label="Six wishes for 2027" class="wish-field" id="wishField">
+<button aria-pressed="false" class="wish-star-btn" data-wish="0" style="--sx:15%;--sy:31%;--delay:-.5s"><span class="star-shape"></span><span class="star-label">Dreams</span></button>
+<button aria-pressed="false" class="wish-star-btn" data-wish="1" style="--sx:34%;--sy:13%;--delay:-1.4s"><span class="star-shape"></span><span class="star-label">Happiness</span></button>
+<button aria-pressed="false" class="wish-star-btn" data-wish="2" style="--sx:52%;--sy:44%;--delay:-2.2s"><span class="star-shape"></span><span class="star-label">Peace</span></button>
+<button aria-pressed="false" class="wish-star-btn" data-wish="3" style="--sx:72%;--sy:17%;--delay:-.9s"><span class="star-shape"></span><span class="star-label">Courage</span></button>
+<button aria-pressed="false" class="wish-star-btn" data-wish="4" style="--sx:86%;--sy:48%;--delay:-1.8s"><span class="star-shape"></span><span class="star-label">Love</span></button>
+<button aria-pressed="false" class="wish-star-btn" data-wish="5" style="--sx:31%;--sy:76%;--delay:-2.6s"><span class="star-shape"></span><span class="star-label">Us</span></button>
+</div>
+<div aria-live="polite" class="sky-wish-card" id="wishCard"><span class="wish-card-icon">✧</span><h2 id="wishTitle">Six wishes for you</h2><p id="wishText">Touch each glowing star to discover a wish from Rori, just for you.</p></div>
+<div class="sky-finale" hidden="" id="skyFinale"><div aria-hidden="true" class="finale-starline">✦　♡　✦</div><h2>Happy New Year, Fofo!</h2><p>Here’s to a beautiful 2027, under the same sky. ♡</p><button class="replay-fireworks" id="replayFireworks">Watch the fireworks again</button></div>
+</div>
+</section>
+</main><script src="effects.js"></script><script src="voxel.js"></script><script src="travel.js"></script><script src="app.js"></script><script src="capsules.js"></script><script src="bunny.js"></script><script src="sky.js"></script>
+</body></html>
